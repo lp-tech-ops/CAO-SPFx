@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es2019",
+    "lib": [
+      "es2019",
+      "dom"
+    ],
+    "experimentalDecorators": true,
+    "jsx": "react",
+    "strict": true,
+    "moduleResolution": "node",
+    "types": [
+      "webpack-env"
+    ],
+    "skipLibCheck": true
+  }
+}

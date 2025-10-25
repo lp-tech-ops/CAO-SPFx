@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.4",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "cao-case-management",
+    "libraryId": "209ae9f2-fa82-4590-955d-576b38620d95",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "cao-case-management",
+    "solutionShortDescription": "cao-case-management description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

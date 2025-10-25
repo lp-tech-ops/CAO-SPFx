@@ -1,0 +1,1 @@
+module.exports = { extends: ['@microsoft/eslint-config-spfx/lib/profiles/react'], parserOptions: { ecmaVersion: 2020 }, rules: {'@typescript-eslint/no-explicit-any': 'off', 'no-useless-escape': 'off', 'no-empty': 'off','@typescript-eslint/no-non-null-assertion': 'off', '@typescript-eslint/ban-types': 'off'} };

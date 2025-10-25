@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "cao-case-management-client-side-solution",
+    "id": "209ae9f2-fa82-4590-955d-576b38620d95",
+    "version": "1.0.0.67",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "cao-case-management description"
+      },
+      "longDescription": {
+        "default": "cao-case-management description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "cao-case-management Feature",
+        "description": "The feature that activates elements of the cao-case-management solution.",
+        "id": "d89443f0-def6-49ba-a72c-d4747818af43",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/cao-case-management.sppkg"
+  }
+}
